@@ -1,0 +1,53 @@
+[
+  {
+    "slug": "kingship-centre",
+    "name": "Kingship Christian Centre",
+    "label": "Kingship Centre",
+    "kind": "Community website",
+    "repo": "thethrivegeneration",
+    "live": "https://kingshipcentre.co.za/",
+    "description": "A public home for a church community, bringing sermons, media and gallery content into one browsable website.",
+    "challenge": "Give visitors one place to find the church’s public content without sending them through scattered pages and links.",
+    "approach": "The repository separates sermons, media and gallery content, with category controls to make larger collections easier to browse.",
+    "visual": [
+      "#31194e",
+      "#f0d98f",
+      "KC",
+      "Sermons · Media · Gallery"
+    ]
+  },
+  {
+    "slug": "uni-residentia",
+    "name": "Uni Residentia",
+    "label": "Uni Residentia",
+    "kind": "Student accommodation website",
+    "repo": "Uni-Residentia",
+    "live": "",
+    "description": "A student accommodation site that brings Bloemfontein residences, room information and application steps together.",
+    "challenge": "Help students and families compare locations and understand how to enquire or apply before making a decision.",
+    "approach": "The public site organises residence information by location and gives enquiries and applications distinct paths. The student portal is a separate project.",
+    "visual": [
+      "#562032",
+      "#f7dbae",
+      "UR",
+      "Residences · Room types · Apply"
+    ]
+  },
+  {
+    "slug": "webpfyer",
+    "name": "WebPfyer",
+    "label": "WebPfyer",
+    "kind": "Studio tool · Web app",
+    "repo": "WebPfyer",
+    "live": "https://mandlalee.github.io/WebPfyer/",
+    "description": "A browser-based tool for turning large images into responsive, web-ready WebP files without uploading originals.",
+    "challenge": "Reduce the repetitive work of resizing and exporting multiple image sizes for websites.",
+    "approach": "WebPfyer processes images in the browser, generates responsive variants and matching HTML, and supports batch exports.",
+    "visual": [
+      "#14234d",
+      "#9be6fd",
+      "WP",
+      "Convert · Resize · Export"
+    ]
+  }
+]
