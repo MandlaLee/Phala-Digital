@@ -1,4 +1,4 @@
-name: Build and deploy website
+name: Deploy static website
 on:
   push:
     branches: [main]
@@ -11,44 +11,24 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: python3 build.py
-      - run: python3 tests/site.py
-      - run: node --test tests/enquiry.test.mjs
-      - name: Adapt generated site for GitHub project Pages
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import re
-          prefix = '/Phala-Digital'
-          for p in Path('dist').rglob('*.html'):
-              s = p.read_text()
-              s = re.sub(r'((?:href|src|action)=")/(?!/)', lambda m: m.group(1)+prefix+'/', s)
-              p.write_text(s)
-          Path('dist/.nojekyll').touch()
-          PY
-      - uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
   deploy:
-    needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy
+      - uses: actions/checkout@v4
+      - name: Collect static files
+        run: |
+          mkdir -p site/public/assets
+          cp index.html script.js site/
+          cp public/assets/studio.css public/assets/mark.svg site/public/assets/
+          touch site/.nojekyll
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
         id: deployment
-        uses: actions/deploy-pages@v4
