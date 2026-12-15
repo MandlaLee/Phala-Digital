@@ -71,6 +71,11 @@ async function main() {
       page.on('console', m => { if (m.type() === 'error') failures.push(m.text()); });
       page.on('response', r => { if (r.status() >= 400) failures.push(`${r.status()} ${r.url()}`); });
       assert.equal((await page.goto(url)).status(), 200);
+      const logo = page.getByRole('link',{name:'Phala Digital',exact:true}).getByRole('img');
+      assert.equal(await logo.getAttribute('src'),'public/assets/cut-p-logo.svg');
+      assert.deepEqual(await logo.evaluate(async img => { await img.decode(); return [img.naturalWidth,img.naturalHeight]; }),[395,96]);
+      assert.equal(await page.locator('link[rel=icon][type="image/svg+xml"]').getAttribute('href'),'public/assets/mark.svg?v=cut-p');
+      assert.equal(await page.locator('link[rel=icon][type="image/png"]').getAttribute('href'),'public/assets/cut-p-favicon.png');
       if (process.env.AXE_PATH) {
         await page.addScriptTag({path: process.env.AXE_PATH});
         const violations = await page.evaluate(async () => (await axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}})).violations.map(v=>v.id));
