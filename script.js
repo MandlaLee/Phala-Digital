@@ -1,2 +1,3 @@
 document.querySelectorAll('[data-service]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('service').value=a.dataset.service;}));
 document.getElementById('brief').addEventListener('submit',e=>{e.preventDefault();const data=new FormData(e.currentTarget);const text=Array.from(data,([k,v])=>k+': '+v).join('\n');const url=URL.createObjectURL(new Blob([text],{type:'text/plain'}));const a=document.createElement('a');a.href=url;a.download='phala-project-brief.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);document.getElementById('status').textContent='Brief downloaded. Nothing was sent.';});
+document.getElementById('brief-fields')?.removeAttribute('disabled');
