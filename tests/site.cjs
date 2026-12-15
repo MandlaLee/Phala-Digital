@@ -9,7 +9,7 @@ const prices = ['R500', 'R650', 'R1,500', 'R100', 'R150', 'R150', 'R250', 'From 
 const types = {'.html':'text/html','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.jpg':'image/jpeg','.png':'image/png'};
 
 async function main() {
-  const server = !process.argv[2] && createServer(async (req, res) => {
+  const server = process.argv[2] ? null : createServer(async (req, res) => {
     const file = resolve(root, '.' + (new URL(req.url, 'http://local').pathname.replace(/^\/Phala-Digital(?=\/)/, '') || '/') + (req.url.endsWith('/') ? 'index.html' : ''));
     if (!file.startsWith(root + '/')) return res.writeHead(404).end();
     try { res.writeHead(200, {'Content-Type': types[extname(file)] || 'text/plain'}).end(await readFile(file)); }
@@ -17,12 +17,13 @@ async function main() {
   });
   if (server) await new Promise(r => server.listen(0, '127.0.0.1', r));
   const url = process.argv[2] || `http://127.0.0.1:${server.address().port}/Phala-Digital/`;
+  const pageOptions = process.env.TEST_PROXY ? {ignoreHTTPSErrors:true} : {};
   let browser;
   try {
     browser = await chromium.launch({executablePath:process.env.CHROMIUM_PATH || undefined, args:['--no-sandbox'], ...(process.env.TEST_PROXY ? {proxy:{server:process.env.TEST_PROXY}} : {})});
     const failures = [];
     for (const width of sizes) {
-      const page = await browser.newPage({ viewport: {width, height:900}, reducedMotion:'reduce' });
+      const page = await browser.newPage({ ...pageOptions, viewport: {width, height:900}, reducedMotion:'reduce' });
       page.on('pageerror', e => failures.push(e.message));
       page.on('console', m => { if (m.type() === 'error') failures.push(m.text()); });
       page.on('response', r => { if (r.status() >= 400) failures.push(`${r.status()} ${r.url()}`); });
@@ -67,7 +68,7 @@ async function main() {
       await page.close();
       console.log(`${width}px: prices, focus, anchors, 11 service CTAs, responsive images and contact links passed`);
     }
-    const page = await browser.newPage();
+    const page = await browser.newPage(pageOptions);
     const requests = [];
     await page.route('https://wa.me/**', async route => {requests.push(route.request().url()); await route.fulfill({status:200,body:'Test intercepted locally'});});
     await page.goto(url);
@@ -86,8 +87,9 @@ async function main() {
     await page.locator('[name=details]').fill('Test email brief');
     await page.getByRole('button',{name:'Open email draft'}).click();
     assert.match(await page.locator('#status').textContent(), /your email app/);
+    const script = await page.evaluate(async () => (await fetch('script.js')).text());
     await page.close();
-    const noJs = await browser.newPage({javaScriptEnabled:false});
+    const noJs = await browser.newPage({...pageOptions,javaScriptEnabled:false});
     await noJs.goto(url);
     assert.equal(await noJs.getByRole('button',{name:'Open email draft'}).isDisabled(),true);
     assert.equal(await noJs.locator('#whatsapp-direct').getAttribute('href'),'https://wa.me/27658524272');
@@ -96,7 +98,6 @@ async function main() {
     const listeners = {}; const detail = {value:'Example & details',addEventListener(){}};
     const status = {}; const fieldset = {disabled:true}; let mail;
     const form = {elements:{service:{value:'Website + .co.za domain',addEventListener(){}},name:{value:''},details:detail},addEventListener:(key,fn)=>listeners[key]=fn};
-    const script = await (await fetch(new URL('script.js',url))).text();
     vm.runInNewContext(script,{document:{querySelector:sel=>({'#brief':form,'#brief-fields':fieldset,'#status':status}[sel]),querySelectorAll:()=>[]},window:{location:{assign:href=>mail=href}}});
     listeners.submit({preventDefault(){},submitter:{value:'email'}});
     assert.equal(fieldset.disabled,false);
