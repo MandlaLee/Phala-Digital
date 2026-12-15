@@ -5,7 +5,7 @@ const { readFile } = require('node:fs/promises');
 const { resolve, extname } = require('node:path');
 const root = resolve(__dirname, '..');
 const sizes = [360, 390, 768, 1024, 1440, 1920];
-const prices = ['R500', 'R650', 'R1,500', 'R100', 'R150', 'R150', 'R250', 'From R250', 'R350', 'R2,500', 'R199/month'];
+const prices = ["R500","R650","R1,500","R100","R150","R150","R250","R350","R2,500","From R250","R199/month"];
 const types = {'.html':'text/html','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.jpg':'image/jpeg','.png':'image/png'};
 
 async function main() {
@@ -39,6 +39,8 @@ async function main() {
       assert.equal(await page.locator(':focus').getAttribute('id'), 'main');
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${width}px has horizontal overflow`);
       assert.deepEqual(await page.locator('.card .price').allTextContents(), prices);
+      assert.deepEqual(await page.locator('#design + .service-ledger h3').allTextContents(), ["Professional CV","Promotional poster","Business flyer","Logo design","Company profile","Business launch package"]);
+      assert.deepEqual(await page.locator('#ongoing-support + .service-ledger h3').allTextContents(), ["Website repairs","Website maintenance"]);
       const anchors = await page.locator('a[href^="#"]').evaluateAll(links => links.every(link => document.querySelector(link.getAttribute('href'))));
       assert.ok(anchors, 'A local link is missing its target');
       const ctas = page.locator('a[data-service]');
