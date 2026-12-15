@@ -1,5 +1,4 @@
-dist/
-.dev.vars*
 .env*
-.wrangler/
-__pycache__/
+node_modules/
+playwright-report/
+test-results/
