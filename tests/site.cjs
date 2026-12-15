@@ -41,6 +41,13 @@ async function main() {
       assert.deepEqual(await page.locator('.card .price').allTextContents(), prices);
       assert.deepEqual(await page.locator('#design + .service-ledger h3').allTextContents(), ["Professional CV","Promotional poster","Business flyer","Logo design","Company profile","Business launch package"]);
       assert.deepEqual(await page.locator('#ongoing-support + .service-ledger h3').allTextContents(), ["Website repairs","Website maintenance"]);
+      const packageCards = page.locator('.package-grid .package-plan');
+      assert.equal(await packageCards.count(), 3);
+      assert.equal(await page.locator('.package-featured [data-service]').getAttribute('data-service'), 'Website + .co.za domain');
+      assert.ok(await packageCards.evaluateAll((cards) => {
+        const ys = cards.map(card => card.getBoundingClientRect().top);
+        return innerWidth > 760 ? ys.every(y => y === ys[0]) : ys[0] < ys[1] && ys[1] < ys[2];
+      }));
       const anchors = await page.locator('a[href^="#"]').evaluateAll(links => links.every(link => document.querySelector(link.getAttribute('href'))));
       assert.ok(anchors, 'A local link is missing its target');
       const ctas = page.locator('a[data-service]');
