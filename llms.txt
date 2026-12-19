@@ -1,6 +1,6 @@
 # Phala Digital
 
-> Phala Digital is a South African web design, development and graphic design studio serving businesses remotely nationwide. Small-business websites start at R500 once-off. The studio also builds online stores and custom web applications, repairs and maintains existing websites, and designs logos, flyers, posters, CVs and company profiles.
+> Phala Digital is a South African technology company focused on web and software development. It builds business websites, online stores and custom web applications for clients nationwide. The company also offers website repairs, maintenance and graphic design, with website packages from R500 once-off.
 
 Base URL: https://mandlalee.github.io/Phala-Digital/
 
@@ -67,5 +67,5 @@ The public portfolio includes Kingship Christian Centre's church and community w
 
 ## Optional
 
-- [About the studio](https://mandlalee.github.io/Phala-Digital/#about): Studio approach and handover.
+- [About Phala Digital](https://mandlalee.github.io/Phala-Digital/#about): Nationwide service and development approach.
 - [Privacy](https://mandlalee.github.io/Phala-Digital/#privacy): How the project brief handles contact details.
