@@ -1,29 +1,71 @@
 # Phala Digital
 
-> Phala Digital is a web design and development studio in Phalaborwa, South Africa. It builds websites, online stores and custom web applications, and offers design and website support for South African businesses.
+> Phala Digital is a South African web design, development and graphic design studio serving businesses remotely nationwide. Small-business websites start at R500 once-off. The studio also builds online stores and custom web applications, repairs and maintains existing websites, and designs logos, flyers, posters, CVs and company profiles.
 
 Base URL: https://mandlalee.github.io/Phala-Digital/
 
-### Website packages
+### Nationwide service area
 
-Prices are once-off and in South African rand. All three packages include responsive design, WhatsApp integration and first-year .co.za domain registration, subject to availability. Hosting and annual domain renewals cost extra.
+Phala Digital accepts remote enquiries from every city, town, township, suburb, village, rural settlement and farming community in South Africa. Customers do not need to travel or be near a studio. The same website packages and quote options are available nationwide. Tell the studio where your business operates if your website needs to show a specific address, delivery area or service area.
 
-- Starter (R500): one page, basic SEO and two design revisions.
-- Business (R1,250): three pages, custom design, a contact form, basic SEO and three design revisions.
-- Professional (R1,500, recommended): five pages, custom design, a contact form, enhanced SEO, Google Maps integration and five design revisions.
+Coverage includes all nine provinces: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern Cape, North West and Western Cape. That includes major centres such as Johannesburg, Pretoria, Cape Town, Durban, Gqeberha and Bloemfontein, as well as smaller communities throughout every province. Places do not have to be listed by name to be covered. Service coverage means remote availability, not physical offices in those places.
 
-The studio also offers CV layouts, promotional posters, business flyers, logos, company profiles and a business launch package. Website repairs start at R250. Website maintenance is R199/month, with hosting separate. Custom web applications and e-commerce projects are quoted individually.
+### How much does a website cost in South Africa?
+
+Phala Digital's published prices are R500 for Starter, R1,250 for Business and R1,500 for Professional. These are once-off website prices in South African rand, not subscription prices. All three include mobile-responsive design, WhatsApp integration and first-year .co.za domain registration, subject to the domain name being available. Hosting and annual domain renewals cost extra. Check the website packages page for the current published terms.
+
+### Which website package should I choose?
+
+- Starter, R500 once-off: one page for business information, services and contact details; mobile-responsive design, WhatsApp integration, basic SEO and two design revisions.
+- Business, R1,250 once-off: three pages, mobile-responsive custom design, WhatsApp integration, a contact form, basic SEO and three design revisions.
+- Professional, R1,500 once-off: five pages, mobile-responsive custom design, WhatsApp integration, a contact form, enhanced SEO, Google Maps integration and five design revisions. This is the studio's recommended package. Compared with Business, R250 more provides two extra pages, two extra design revisions, enhanced SEO and Google Maps integration.
+
+### Can I get a one-page website with WhatsApp?
+
+Yes. Starter is the R500 once-off one-page package, and WhatsApp integration is included in all three packages. If enquiries need to come through a contact form as well, Business and Professional include one. For a Google Maps integration, choose Professional.
+
+### Is a .co.za domain included? What about hosting, renewals and support?
+
+All three packages include first-year .co.za domain registration, subject to name availability. Website hosting and annual domain renewals are separate. Monthly maintenance is also a separate service. If you already own a domain or have hosting, include that in your enquiry so the studio can confirm what the project requires. Google Maps integration is not the same as managing a Google Business Profile, and included SEO is not a ranking guarantee.
+
+### Can you repair an existing website or update it every month?
+
+Website repairs start at R250. Phala Digital reviews the existing site and quotes for the specific work. Share the current URL and describe the issue, for example a broken page, a display problem on mobile or an enquiry form that is not working. Website maintenance is R199/month for basic maintenance and limited content updates; hosting is separate. For a broader redesign or a repair outside routine maintenance, ask for a project quote.
+
+### How much does an e-commerce website or custom web application cost?
+
+Phala Digital builds both, and quotes each project individually; the standard website package prices are not online-store or web-app prices. For a store, describe what you sell, approximately how many products you have, and your payment and delivery needs. For an app, describe who will use it, what tasks it needs to support and any systems it needs to connect to. The studio confirms the scope and pricing before work starts.
+
+### What if I only need a logo, company profile, flyer or CV?
+
+- Professional CV layout: R100, with a target delivery of one hour.
+- Promotional poster: R150 for one design, with a target delivery of one to two hours.
+- Business flyer: R150 for one design, with a target delivery of one to two hours.
+- Business logo design: R250, with a target delivery of the same day.
+- Company profile design: R350, with a target delivery of the same day.
+- Business launch package: R2,500 for a website, a logo, a company profile and three promotional graphics. Confirm the website scope when requesting a quote.
+
+Design delivery times are targets, not guarantees. The studio confirms delivery, the work included and any deposit before starting. The site does not publish one standard turnaround for all websites.
+
+### How do I get a quote from anywhere in South Africa?
+
+WhatsApp **065 852 4272** (+27 65 852 4272) or email **phaladigital@gmail.com**. Include your business name, where you operate, what you need, your deadline and any existing website link. For a new site, mention the pages or features you want. The online project brief prepares a WhatsApp or email draft; it does not send automatically. Do not include passwords or payment information in the brief.
+
+### Where can I see previous work?
+
+The public portfolio includes Kingship Christian Centre's church and community website, Uni Residentia's student accommodation website for Bloemfontein residences, and WebPfyer, a browser-based tool for preparing responsive WebP images. The accommodation website and the student portal are separate projects.
 
 ## Official pages
 
-- [Website packages](https://mandlalee.github.io/Phala-Digital/#website-packages): Current prices, inclusions and exclusions.
-- [Design services](https://mandlalee.github.io/Phala-Digital/#design): Design service prices and target delivery times.
+- [Phala Digital](https://mandlalee.github.io/Phala-Digital/): Studio homepage and an overview of services.
+- [Website packages](https://mandlalee.github.io/Phala-Digital/#website-packages): Current prices, inclusions, revisions and exclusions.
+- [Design services](https://mandlalee.github.io/Phala-Digital/#design): Individual design prices, target delivery times and the business launch bundle.
 - [Website repairs and maintenance](https://mandlalee.github.io/Phala-Digital/#ongoing-support): Repair quotes and monthly maintenance.
-- [Custom development](https://mandlalee.github.io/Phala-Digital/#custom-development): Custom web applications and e-commerce.
-- [Selected projects](https://mandlalee.github.io/Phala-Digital/#work): Portfolio featuring Kingship Christian Centre, Uni Residentia and WebPfyer.
-- [About the studio](https://mandlalee.github.io/Phala-Digital/#about): Location and approach.
-- [Get a quote](https://mandlalee.github.io/Phala-Digital/#contact): Open a project brief or contact the studio on WhatsApp at 065 852 4272 or by email at phaladigital@gmail.com. The brief opens a draft; it does not send automatically.
+- [Custom development](https://mandlalee.github.io/Phala-Digital/#custom-development): Custom web applications and e-commerce websites.
+- [Selected projects](https://mandlalee.github.io/Phala-Digital/#work): Public portfolio and project details.
+- [Get a quote](https://mandlalee.github.io/Phala-Digital/#contact): Direct WhatsApp and email options or a project brief.
 
 ## Optional
 
+- [About the studio](https://mandlalee.github.io/Phala-Digital/#about): Studio approach and handover.
 - [Privacy](https://mandlalee.github.io/Phala-Digital/#privacy): How the project brief handles contact details.
