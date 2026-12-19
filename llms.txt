@@ -1,0 +1,29 @@
+# Phala Digital
+
+> Phala Digital is a web design and development studio in Phalaborwa, South Africa. It builds websites, online stores and custom web applications, and offers design and website support for South African businesses.
+
+Base URL: https://mandlalee.github.io/Phala-Digital/
+
+### Website packages
+
+Prices are once-off and in South African rand. All three packages include responsive design, WhatsApp integration and first-year .co.za domain registration, subject to availability. Hosting and annual domain renewals cost extra.
+
+- Starter (R500): one page, basic SEO and two design revisions.
+- Business (R1,250): three pages, custom design, a contact form, basic SEO and three design revisions.
+- Professional (R1,500, recommended): five pages, custom design, a contact form, enhanced SEO, Google Maps integration and five design revisions.
+
+The studio also offers CV layouts, promotional posters, business flyers, logos, company profiles and a business launch package. Website repairs start at R250. Website maintenance is R199/month, with hosting separate. Custom web applications and e-commerce projects are quoted individually.
+
+## Official pages
+
+- [Website packages](https://mandlalee.github.io/Phala-Digital/#website-packages): Current prices, inclusions and exclusions.
+- [Design services](https://mandlalee.github.io/Phala-Digital/#design): Design service prices and target delivery times.
+- [Website repairs and maintenance](https://mandlalee.github.io/Phala-Digital/#ongoing-support): Repair quotes and monthly maintenance.
+- [Custom development](https://mandlalee.github.io/Phala-Digital/#custom-development): Custom web applications and e-commerce.
+- [Selected projects](https://mandlalee.github.io/Phala-Digital/#work): Portfolio featuring Kingship Christian Centre, Uni Residentia and WebPfyer.
+- [About the studio](https://mandlalee.github.io/Phala-Digital/#about): Location and approach.
+- [Get a quote](https://mandlalee.github.io/Phala-Digital/#contact): Open a project brief or contact the studio on WhatsApp at 065 852 4272 or by email at phaladigital@gmail.com. The brief opens a draft; it does not send automatically.
+
+## Optional
+
+- [Privacy](https://mandlalee.github.io/Phala-Digital/#privacy): How the project brief handles contact details.
